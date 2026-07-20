@@ -1,7 +1,7 @@
-[gd_scene load_steps=9 format=3 uid="uid://b5pmvvi56h3vd"]
+[gd_scene format=3 uid="uid://b5pmvvi56h3vd"]
 
 [ext_resource type="Script" uid="uid://blsdg7f0y2xrx" path="res://Stages/IntroOptions/IntroOptions.gd" id="1_dnsol"]
-[ext_resource type="Texture2D" uid="uid://cid6xr882pgdm" path="res://Assets/Drawn/Duction/all3.png" id="1_uojr1"]
+[ext_resource type="Texture2D" uid="uid://cid6xr882pgdm" path="res://Assets/00VIBRANT/Drawn/Duction/all3.png" id="1_uojr1"]
 [ext_resource type="Script" uid="uid://x0poab2ufpp8" path="res://Common/GameButton.gd" id="3_dnsol"]
 [ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="3_mtdub"]
 [ext_resource type="FontFile" uid="uid://bxr12aee8vmc4" path="res://Assets/Fonts/Storyboo.TTF" id="4_mtdub"]

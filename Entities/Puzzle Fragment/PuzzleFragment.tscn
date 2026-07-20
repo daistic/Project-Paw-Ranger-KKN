@@ -1,6 +1,6 @@
-[gd_scene load_steps=3 format=3 uid="uid://fri42p2bfp5d"]
+[gd_scene format=3 uid="uid://fri42p2bfp5d"]
 
-[ext_resource type="Texture2D" uid="uid://b886bceaggxyi" path="res://Assets/Placeholders/fragmenrR placeholder.png" id="1_gg6uq"]
+[ext_resource type="Texture2D" uid="uid://b886bceaggxyi" path="res://Assets/00VIBRANT/Placeholders/fragmenrR placeholder.png" id="1_gg6uq"]
 [ext_resource type="Script" uid="uid://bsphrfsdwkoka" path="res://Entities/Puzzle Fragment/PuzzleFragment.gd" id="1_y2dq8"]
 
 [node name="PuzzleFragment" type="Area2D"]

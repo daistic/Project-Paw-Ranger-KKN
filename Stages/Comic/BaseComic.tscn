@@ -1,16 +1,16 @@
-[gd_scene load_steps=18 format=3 uid="uid://dcso33gyulutw"]
+[gd_scene format=3 uid="uid://dcso33gyulutw"]
 
 [ext_resource type="Script" uid="uid://cqiogfq8sk4q4" path="res://Stages/Comic/Comic.gd" id="1_3dhto"]
-[ext_resource type="Resource" uid="uid://ceciey5lhgr6a" path="res://Stages/Comic/Test/dialoguesample.tres" id="2_27l8w"]
+[ext_resource type="Resource" uid="uid://ceciey5lhgr6a" path="res://Stages/Comic/00VIBRANT/Test/dialoguesample.tres" id="2_27l8w"]
 [ext_resource type="Texture2D" uid="uid://bk86bt7xokts0" path="res://Assets/white_texture.png" id="3_vsjab"]
 [ext_resource type="FontFile" uid="uid://bxr12aee8vmc4" path="res://Assets/Fonts/Storyboo.TTF" id="4_vsjab"]
 [ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="5_f6177"]
+[ext_resource type="FontFile" uid="uid://cm02roudc1yw6" path="res://Assets/Fonts/Cheese Milky.otf" id="5_kq7fi"]
 [ext_resource type="Script" uid="uid://x0poab2ufpp8" path="res://Common/GameButton.gd" id="5_w7vhx"]
 
 [sub_resource type="Gradient" id="Gradient_27l8w"]
-offsets = PackedFloat32Array(0, 0.6, 0.8, 0.9, 1)
-colors = PackedColorArray(0, 0, 0, 0.6666667, 0, 0, 0, 0.47058824, 0, 0, 0, 0.27450982, 0, 0, 0, 0.05882353, 0, 0, 0, 0)
-metadata/_snap_enabled = true
+offsets = PackedFloat32Array(0, 0.80638295, 1)
+colors = PackedColorArray(0, 0, 0, 0.7254902, 0, 0, 0, 0.54901963, 0, 0, 0, 0)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_vsjab"]
 gradient = SubResource("Gradient_27l8w")
@@ -19,8 +19,9 @@ fill_to = Vector2(0.5, 0)
 metadata/_snap_enabled = true
 
 [sub_resource type="LabelSettings" id="LabelSettings_w7vhx"]
-font = ExtResource("4_vsjab")
-font_size = 24
+font = ExtResource("5_kq7fi")
+font_size = 32
+outline_size = 2
 
 [sub_resource type="FontVariation" id="FontVariation_27l8w"]
 base_font = ExtResource("4_vsjab")
@@ -252,7 +253,7 @@ _data = {
 &"Start": SubResource("Animation_w7vhx")
 }
 
-[node name="BaseComic" type="Control"]
+[node name="BaseComic" type="Control" unique_id=1421982500]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -263,7 +264,7 @@ mouse_filter = 1
 script = ExtResource("1_3dhto")
 dialogue = ExtResource("2_27l8w")
 
-[node name="PanelParent" type="Control" parent="."]
+[node name="PanelParent" type="Control" parent="." unique_id=1821839016]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -272,7 +273,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 1
 
-[node name="Illustration" type="TextureRect" parent="PanelParent"]
+[node name="Illustration" type="TextureRect" parent="PanelParent" unique_id=577194058]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -282,7 +283,7 @@ grow_vertical = 2
 texture = ExtResource("3_vsjab")
 expand_mode = 3
 
-[node name="Illustration2" type="TextureRect" parent="PanelParent"]
+[node name="Illustration2" type="TextureRect" parent="PanelParent" unique_id=340061864]
 z_index = -1
 layout_mode = 1
 anchors_preset = 15
@@ -292,9 +293,9 @@ grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 3
 
-[node name="TextArea" type="TextureRect" parent="."]
+[node name="TextArea" type="TextureRect" parent="." unique_id=825573544]
 visible = false
-custom_minimum_size = Vector2(0, 175)
+custom_minimum_size = Vector2(0, 200)
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -305,7 +306,7 @@ grow_horizontal = 2
 grow_vertical = 0
 texture = SubResource("GradientTexture2D_vsjab")
 
-[node name="MarginContainer" type="MarginContainer" parent="TextArea"]
+[node name="MarginContainer" type="MarginContainer" parent="TextArea" unique_id=574640758]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -317,33 +318,33 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 150
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="TextArea/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="TextArea/MarginContainer" unique_id=1817334666]
 layout_mode = 2
 
-[node name="SpeakerLabel" type="Label" parent="TextArea/MarginContainer/VBoxContainer"]
+[node name="SpeakerLabel" type="Label" parent="TextArea/MarginContainer/VBoxContainer" unique_id=2144925206]
 custom_minimum_size = Vector2(0, 35)
 layout_mode = 2
 size_flags_vertical = 1
 label_settings = SubResource("LabelSettings_w7vhx")
 vertical_alignment = 1
 
-[node name="HSeparator" type="HSeparator" parent="TextArea/MarginContainer/VBoxContainer"]
+[node name="HSeparator" type="HSeparator" parent="TextArea/MarginContainer/VBoxContainer" unique_id=1963648521]
 custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 size_flags_horizontal = 0
 
-[node name="LineLabel" type="RichTextLabel" parent="TextArea/MarginContainer/VBoxContainer"]
+[node name="LineLabel" type="RichTextLabel" parent="TextArea/MarginContainer/VBoxContainer" unique_id=1830715406]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_fonts/normal_font = ExtResource("4_vsjab")
+theme_override_fonts/normal_font = ExtResource("5_kq7fi")
 theme_override_fonts/bold_font = SubResource("FontVariation_27l8w")
-theme_override_font_sizes/normal_font_size = 20
-theme_override_font_sizes/bold_font_size = 20
+theme_override_font_sizes/normal_font_size = 32
+theme_override_font_sizes/bold_font_size = 32
 bbcode_enabled = true
-text = "Loru  Ipsun"
+text = "Halo nama ku beny, disini aku akan mengajati perihal zoonosis Halo nama ku beny, disini aku akan mengajati perihal zoonosis Halo nama ku beny, disini aku akan mengajati perihal zoonosis "
 scroll_following = true
 
-[node name="RemoveCoverButton" type="TextureButton" parent="."]
+[node name="RemoveCoverButton" type="TextureButton" parent="." unique_id=1057224796]
 visible = false
 custom_minimum_size = Vector2(250, 50)
 layout_mode = 1
@@ -363,7 +364,7 @@ ignore_texture_size = true
 stretch_mode = 0
 script = ExtResource("5_w7vhx")
 
-[node name="Label" type="Label" parent="RemoveCoverButton"]
+[node name="Label" type="Label" parent="RemoveCoverButton" unique_id=589113321]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -375,14 +376,12 @@ label_settings = SubResource("LabelSettings_f6177")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="TypingTimer" type="Timer" parent="."]
+[node name="TypingTimer" type="Timer" parent="." unique_id=2091221468]
 wait_time = 0.05
 one_shot = true
 
-[node name="ComicAnimation" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_vsjab")
-}
+[node name="ComicAnimation" type="AnimationPlayer" parent="." unique_id=1806304946]
+libraries/ = SubResource("AnimationLibrary_vsjab")
 
 [connection signal="pressed" from="RemoveCoverButton" to="." method="_on_remove_cover_button_pressed"]
 [connection signal="timeout" from="TypingTimer" to="." method="_on_timer_timeout"]

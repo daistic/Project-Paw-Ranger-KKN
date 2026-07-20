@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://fvbglxmndqo2"]
+[gd_scene format=3 uid="uid://fvbglxmndqo2"]
 
 [ext_resource type="Script" uid="uid://0s666fi80js0" path="res://Stages/Puzzle/Puzzle.gd" id="1_ad5m0"]
 [ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="2_ad5m0"]

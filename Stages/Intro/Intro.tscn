@@ -1,16 +1,16 @@
-[gd_scene load_steps=16 format=3 uid="uid://b55qor3r7rpy4"]
+[gd_scene format=3 uid="uid://b55qor3r7rpy4"]
 
 [ext_resource type="Script" uid="uid://cyfcfxi74j2y5" path="res://Stages/Intro/Intro.gd" id="1_gdlpu"]
 [ext_resource type="Texture2D" uid="uid://bk86bt7xokts0" path="res://Assets/white_texture.png" id="1_tsgcr"]
-[ext_resource type="Texture2D" uid="uid://d1xg3v7a1cjkp" path="res://Assets/Drawn/Intro/sc1.6.png" id="2_3lht5"]
+[ext_resource type="Texture2D" uid="uid://d1xg3v7a1cjkp" path="res://Assets/00VIBRANT/Drawn/Intro/sc1.6.png" id="2_3lht5"]
 [ext_resource type="LabelSettings" uid="uid://bmky0j7y04kum" path="res://Common/Font Resources/StoryBook_White_22.tres" id="2_u6u05"]
 [ext_resource type="Script" uid="uid://x0poab2ufpp8" path="res://Common/GameButton.gd" id="3_cx5bo"]
 [ext_resource type="FontFile" uid="uid://bxr12aee8vmc4" path="res://Assets/Fonts/Storyboo.TTF" id="4_gdlpu"]
-[ext_resource type="Texture2D" uid="uid://dvpuabqnjg6jq" path="res://Assets/Drawn/Intro/Sc1.1.png" id="4_skkb8"]
-[ext_resource type="Texture2D" uid="uid://c2dnywgph1od3" path="res://Assets/Drawn/Intro/Sc1.2.png" id="6_7i3j8"]
-[ext_resource type="Texture2D" uid="uid://pu5wjsquuoh8" path="res://Assets/Drawn/Intro/Sc1.3.png" id="7_k1lsf"]
-[ext_resource type="Texture2D" uid="uid://crcjciaipgt81" path="res://Assets/Drawn/Intro/sc1.4.png" id="8_sttgl"]
-[ext_resource type="Texture2D" uid="uid://dgo2m132xxivs" path="res://Assets/Drawn/Intro/sc1.5.png" id="9_nsxuu"]
+[ext_resource type="Texture2D" uid="uid://dvpuabqnjg6jq" path="res://Assets/00VIBRANT/Drawn/Intro/Sc1.1.png" id="4_skkb8"]
+[ext_resource type="Texture2D" uid="uid://c2dnywgph1od3" path="res://Assets/00VIBRANT/Drawn/Intro/Sc1.2.png" id="6_7i3j8"]
+[ext_resource type="Texture2D" uid="uid://pu5wjsquuoh8" path="res://Assets/00VIBRANT/Drawn/Intro/Sc1.3.png" id="7_k1lsf"]
+[ext_resource type="Texture2D" uid="uid://crcjciaipgt81" path="res://Assets/00VIBRANT/Drawn/Intro/sc1.4.png" id="8_sttgl"]
+[ext_resource type="Texture2D" uid="uid://dgo2m132xxivs" path="res://Assets/00VIBRANT/Drawn/Intro/sc1.5.png" id="9_nsxuu"]
 
 [sub_resource type="Animation" id="Animation_p4lkr"]
 length = 0.001

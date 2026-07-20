@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bbaafck3owe7m"]
+
+[ext_resource type="PackedScene" uid="uid://dcso33gyulutw" path="res://Stages/Comic/BaseComic.tscn" id="1_1njst"]
+[ext_resource type="Resource" uid="uid://po7vd2bfi66r" path="res://Stages/Comic/00VIBRANT/AfterBluePuzzle/AfterBluePuzzle.tres" id="2_68nv7"]
+[ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="3_ice8q"]
+
+[node name="AfterBluePuzzle" unique_id=1460866034 instance=ExtResource("1_1njst")]
+dialogue = ExtResource("2_68nv7")
+next_scene_key = "comic:ending comic"
+
+[node name="Illustration" parent="PanelParent" index="0"]
+texture = ExtResource("3_ice8q")
