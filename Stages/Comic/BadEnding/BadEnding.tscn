@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b67aiktt01dfb"]
+
+[ext_resource type="PackedScene" uid="uid://dcso33gyulutw" path="res://Stages/Comic/BaseComic.tscn" id="1_ow6a3"]
+[ext_resource type="Resource" uid="uid://7gtre4ou34vj" path="res://Stages/Comic/BadEnding/BadEnding.tres" id="2_5tdrd"]
+
+[node name="BaseComic" unique_id=1421982500 instance=ExtResource("1_ow6a3")]
+dialogue = ExtResource("2_5tdrd")

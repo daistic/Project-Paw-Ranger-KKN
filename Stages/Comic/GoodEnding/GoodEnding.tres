@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialogueResource" format=3 uid="uid://cthenvs7cpxl"]
+
+[ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_rrgo8"]
+[ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_1s6td"]
+
+[sub_resource type="Resource" id="Resource_ir31p"]
+script = ExtResource("1_rrgo8")
+speaker_name = "Mio"
+text = "Cuci lukanya dengan [b]air mengalir dan sabun selama 15 menit[/b] ya."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[resource]
+script = ExtResource("2_1s6td")
+lines = Array[ExtResource("1_rrgo8")]([SubResource("Resource_ir31p")])
+metadata/_custom_type_script = "uid://icyiph7n2cnx"

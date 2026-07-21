@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="DialogueResource" format=3 uid="uid://7gtre4ou34vj"]
+
+[ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_1oy8n"]
+[ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_epist"]
+
+[sub_resource type="Resource" id="Resource_5i30g"]
+script = ExtResource("1_1oy8n")
+speaker_name = "Gilang"
+text = "Hmm... badanku kok demam ya? Kepalaku juga pusing..."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[resource]
+script = ExtResource("2_epist")
+lines = Array[ExtResource("1_1oy8n")]([SubResource("Resource_5i30g")])
+metadata/_custom_type_script = "uid://icyiph7n2cnx"

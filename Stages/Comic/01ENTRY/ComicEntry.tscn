@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://dma2xa2vhpt7m"]
+[gd_scene format=3 uid="uid://dma2xa2vhpt7m"]
 
-[ext_resource type="Script" uid="uid://c821pvy70ku43" path="res://Stages/Comic/Entry/ComicEntry.gd" id="1_2owvd"]
+[ext_resource type="Script" uid="uid://c821pvy70ku43" path="res://Stages/Comic/01ENTRY/ComicEntry.gd" id="1_2owvd"]
 
 [node name="ComicEntry" type="Control"]
 layout_mode = 3

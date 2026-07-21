@@ -24,8 +24,12 @@ font_size = 32
 outline_size = 2
 
 [sub_resource type="FontVariation" id="FontVariation_27l8w"]
-base_font = ExtResource("4_vsjab")
+base_font = ExtResource("5_kq7fi")
 variation_embolden = 0.75
+
+[sub_resource type="FontVariation" id="FontVariation_kq7fi"]
+base_font = ExtResource("5_kq7fi")
+variation_transform = Transform2D(1, 0.15, 0, 1, 0, 0)
 
 [sub_resource type="LabelSettings" id="LabelSettings_f6177"]
 font = ExtResource("4_vsjab")
@@ -338,10 +342,12 @@ layout_mode = 2
 size_flags_vertical = 3
 theme_override_fonts/normal_font = ExtResource("5_kq7fi")
 theme_override_fonts/bold_font = SubResource("FontVariation_27l8w")
+theme_override_fonts/italics_font = SubResource("FontVariation_kq7fi")
 theme_override_font_sizes/normal_font_size = 32
 theme_override_font_sizes/bold_font_size = 32
+theme_override_font_sizes/italics_font_size = 32
 bbcode_enabled = true
-text = "Halo nama ku beny, disini aku akan mengajati perihal zoonosis Halo nama ku beny, disini aku akan mengajati perihal zoonosis Halo nama ku beny, disini aku akan mengajati perihal zoonosis "
+text = "lorum ipsum"
 scroll_following = true
 
 [node name="RemoveCoverButton" type="TextureButton" parent="." unique_id=1057224796]
