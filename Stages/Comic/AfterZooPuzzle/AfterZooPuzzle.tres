@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="DialogueResource" format=3 uid="uid://d3upx7fye548k"]
+
+[ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_27ljm"]
+[ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_gag8r"]
+
+[sub_resource type="Resource" id="Resource_rrgo8"]
+script = ExtResource("1_27ljm")
+text = "Sudah selesai untuk suntikan hari ini. Nanti Gilang harus kembali sesuai jadwal vaksin berikutnya."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_q46x8"]
+script = ExtResource("1_27ljm")
+line_event = 11
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[resource]
+script = ExtResource("2_gag8r")
+lines = Array[ExtResource("1_27ljm")]([SubResource("Resource_rrgo8"), SubResource("Resource_q46x8")])
+metadata/_custom_type_script = "uid://icyiph7n2cnx"

@@ -19,7 +19,6 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_gfcgq"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“....sorry..”"
 panel = ExtResource("2_iwric")
 line_event = 3
@@ -27,7 +26,6 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_4o4hb"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“In the end I couldn’t stop you.”"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
@@ -38,7 +36,6 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_klsp1"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“....are you… going to continue?...”"
 panel = ExtResource("3_csehh")
 line_event = 3
@@ -46,25 +43,21 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_mic4e"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“...all that’s left for you is the [b]last stained glass[/b]”"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_e3o2k"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“...then, not just us, but [b]everyone[/b] in the world will be able to feel sadness….”"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_0eipo"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“....heh…”"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_mmeeb"]
 script = ExtResource("1_iwric")
-speaker_name = "Blue"
 text = "“.........................heh…”"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 

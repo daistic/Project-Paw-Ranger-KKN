@@ -1,10 +1,12 @@
 extends Node2D
 
 var puzzles: Dictionary[String, PackedScene] = {
-	"yellow puzzle" : preload("uid://c20l2qah52w7m"),
-	"red puzzle" : preload("uid://cd7exattou3g7"),
-	"blue puzzle" : preload("uid://b0s85887i47yy"),
-	"ending puzzle" : preload("uid://b3itv7p4njbjo")
+	#"yellow puzzle" : preload("uid://c20l2qah52w7m"),
+	#"red puzzle" : preload("uid://cd7exattou3g7"),
+	#"blue puzzle" : preload("uid://b0s85887i47yy"),
+	#"ending puzzle" : preload("uid://b3itv7p4njbjo")
+	
+	"zoo puzzle": preload("uid://botn7hyl4uvl0")
 }
 
 func _ready() -> void:

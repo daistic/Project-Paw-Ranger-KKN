@@ -13,19 +13,16 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_op4yp"]
 script = ExtResource("2_op4yp")
-speaker_name = "Red"
 text = "Hello It's me"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_yrmf5"]
 script = ExtResource("2_op4yp")
-speaker_name = "Yellow"
 text = "long long test"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_6ta1n"]
 script = ExtResource("2_op4yp")
-speaker_name = "Blue"
 text = "Tis Change"
 panel = ExtResource("3_6ta1n")
 line_event = 3
@@ -33,7 +30,6 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_qhthu"]
 script = ExtResource("2_op4yp")
-speaker_name = "Yahooo"
 text = "bb"
 panel = ExtResource("2_yrmf5")
 line_event = 2
@@ -41,7 +37,6 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_gl3qo"]
 script = ExtResource("2_op4yp")
-speaker_name = "asaa"
 text = "monolo"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 

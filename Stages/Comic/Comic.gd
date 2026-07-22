@@ -6,13 +6,14 @@ extends Control
 @onready var illustration_2: TextureRect = $PanelParent/Illustration2
 
 @onready var text_area: TextureRect = $TextArea
-@onready var speaker_label: Label = $TextArea/MarginContainer/VBoxContainer/SpeakerLabel
-@onready var line_label: RichTextLabel = $TextArea/MarginContainer/VBoxContainer/LineLabel
+@onready var speaker: TextureRect = $TextArea/MarginContainer/Speaker
+@onready var line_label: RichTextLabel = $TextArea/LineContainer/LineBox/MarginContainer/LineLabel
 
 @onready var typing_timer: Timer = $TypingTimer
 @onready var comic_animation: AnimationPlayer = $ComicAnimation
 
 @onready var remove_cover_button: GameButton = $RemoveCoverButton
+@onready var zoo_buttons: HBoxContainer = $ZooButtons
 
 @export var dialogue: DialogueResource
 @export var next_scene_key: String
@@ -69,10 +70,15 @@ func _handle_line_events() -> void:
 			_handle_text_area()
 		DialogueStruct.EVENTS.FINISH_GAME:
 			GameManager.go_to_main_menu()
+		DialogueStruct.EVENTS.ZOO_OPTIONS:
+			text_area.hide()
+			zoo_buttons.show()
 
 func _handle_text_area() -> void:
 	if is_typing == false:
-		speaker_label.text = dialogue.lines[line_index].speaker_name
+		if dialogue.lines[line_index].speaker_texture:
+			speaker.texture = dialogue.lines[line_index].speaker_texture
+		
 		_start_typing(dialogue.lines[line_index].text)
 	else:
 		_finish_typing()
@@ -130,3 +136,9 @@ func _on_remove_cover_button_pressed() -> void:
 	line_index += 1
 	remove_cover_button.hide()
 	_handle_line_events()
+
+func _on_main_menu_button_pressed() -> void:
+	GameManager.go_to_main_menu()
+
+func _on_retry_button_pressed() -> void:
+	GameManager.go_to_zoo_options()

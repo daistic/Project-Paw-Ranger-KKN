@@ -19,6 +19,7 @@ var comics: Dictionary[String, PackedScene] = {
 	
 	"before options": preload("uid://1m2ktw4u47jn"),
 	"good ending": preload("uid://bv5qxfs7jg03q"),
+	"after zoo puzzle": preload("uid://cuemjx0argwok"),
 	"bad ending": preload("uid://b67aiktt01dfb")
 }
 

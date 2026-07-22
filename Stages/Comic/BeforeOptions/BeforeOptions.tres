@@ -1,87 +1,53 @@
 [gd_resource type="Resource" script_class="DialogueResource" format=3 uid="uid://bj4e665asgnf3"]
 
 [ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_4jjyg"]
+[ext_resource type="Texture2D" uid="uid://jcgkyqlcx7rj" path="res://Assets/Drawn/Intro/ZOO INTRO1.png" id="2_hrysu"]
 [ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_sejeh"]
-
-[sub_resource type="Resource" id="Resource_ce7tp"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Selamat pagi, Gilang!  kok, kamu lemes banget?"
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_fhrvw"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Gilang"
-text = " Pagi, Mio. [i]*menghela nafas*[/i] Aku gak mau berangkat sekolah."
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_kq7fi"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Loh, kok gitu? Apa karena penyakit aneh itu ya?"
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_0ao1x"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Gilang"
-text = "[i]*mengangguk*[/i] Aku takut terjangkit. Katanya gak bisa disembuhin."
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_4jjyg"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Itu bukan penyakit aneh, Namanya rabies. Memang rabies itu penyakit yang berbahaya. Tapi jangan panik dulu."
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_sejeh"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Gilang"
-text = "Emangnya bisa sembuh?"
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_8qe3x"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Kalau gejalanya sudah muncul, rabies sangat sulit disembuhkan. Tapi rabies bisa dicegah kalau setelah digigit atau dicakar hewan yang dicurigai rabies kita segera membersihkan luka dan pergi ke puskesmas atau rumah sakit."
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_dk57b"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Gilang"
-text = "Oh, jadi yang penting cepat ditangani ya?"
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_q5pfd"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Betul! Yuk, berangkat sekolah."
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_00cid"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Gilang"
-text = "Kasihan ya… aku mau lihat lebih dekat."
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
-
-[sub_resource type="Resource" id="Resource_vhn71"]
-script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Eh, jangan! Jangan dekati dulu!"
-metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+[ext_resource type="Texture2D" uid="uid://bp07rrgbs3g2v" path="res://Assets/Drawn/TextArea/ZOO TV IMG DRAFT2.png" id="3_vhn71"]
+[ext_resource type="Texture2D" uid="uid://bowiye0o671a7" path="res://Assets/Drawn/Intro/ZOO INTRO2.png" id="4_0jfjh"]
+[ext_resource type="Texture2D" uid="uid://t23ska6c35mo" path="res://Assets/Drawn/Intro/ZOO INTRO3.png" id="5_hrlmk"]
+[ext_resource type="Texture2D" uid="uid://bstsjqcy7ype7" path="res://Assets/Drawn/Intro/ZOO INTRO4.png" id="6_pf0o4"]
+[ext_resource type="Texture2D" uid="uid://cmcc52vl3e6ny" path="res://Assets/Drawn/Intro/ZOO INTRO5.png" id="8_078dp"]
 
 [sub_resource type="Resource" id="Resource_hrysu"]
 script = ExtResource("1_4jjyg")
-speaker_name = "Gilang"
-text = "Aduh! Tanganku berdarah!"
+panel = ExtResource("2_hrysu")
+line_event = 2
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
-[sub_resource type="Resource" id="Resource_yakn0"]
+[sub_resource type="Resource" id="Resource_1oy8n"]
 script = ExtResource("1_4jjyg")
-speaker_name = "Mio"
-text = "Tenang, Gilang. Kita harus cepat membersihkan lukanya."
+speaker_texture = ExtResource("3_vhn71")
+text = "Di dunia dimana hewan dan manusia hidup rukun, di sudut Kota Safari, hiduplah seekor kucing pemberani bernama Mio yang dikenal sebagai [b]Paw Ranger[/b]. "
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_fe62q"]
+script = ExtResource("1_4jjyg")
+text = "Setiap hari, ia selalu membantu orang-orang di sekitarnya tanpa lelah dan penuh semangat. "
+panel = ExtResource("4_0jfjh")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_e44ut"]
+script = ExtResource("1_4jjyg")
+text = "Keluarga, tetangga, dan teman-teman sangat menyayanginya."
+panel = ExtResource("5_hrlmk")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_p67gn"]
+script = ExtResource("1_4jjyg")
+text = "Suatu hari, Kota Safari digemparkan oleh berita wabah penyakit rabies."
+panel = ExtResource("6_pf0o4")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_cvkdv"]
+script = ExtResource("1_4jjyg")
+text = "Manusia dan hewan bisa terjangkit. Mio yang pemberani berusaha untuk mencari tahu cara mencegahnya. Karena siapapun bisa terjangkit, termasuk dirinya."
+panel = ExtResource("8_078dp")
+line_event = 3
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [resource]
 script = ExtResource("2_sejeh")
-lines = Array[ExtResource("1_4jjyg")]([SubResource("Resource_ce7tp"), SubResource("Resource_fhrvw"), SubResource("Resource_kq7fi"), SubResource("Resource_0ao1x"), SubResource("Resource_4jjyg"), SubResource("Resource_sejeh"), SubResource("Resource_8qe3x"), SubResource("Resource_dk57b"), SubResource("Resource_q5pfd"), SubResource("Resource_00cid"), SubResource("Resource_vhn71"), SubResource("Resource_hrysu"), SubResource("Resource_yakn0")])
+lines = Array[ExtResource("1_4jjyg")]([SubResource("Resource_hrysu"), SubResource("Resource_1oy8n"), SubResource("Resource_fe62q"), SubResource("Resource_e44ut"), SubResource("Resource_p67gn"), SubResource("Resource_cvkdv")])
 metadata/_custom_type_script = "uid://icyiph7n2cnx"

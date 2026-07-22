@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cuemjx0argwok"]
+
+[ext_resource type="PackedScene" uid="uid://dcso33gyulutw" path="res://Stages/Comic/BaseComic.tscn" id="1_tvdcj"]
+[ext_resource type="Resource" uid="uid://d3upx7fye548k" path="res://Stages/Comic/AfterZooPuzzle/AfterZooPuzzle.tres" id="2_q46x8"]
+
+[node name="BaseComic" unique_id=1421982500 instance=ExtResource("1_tvdcj")]
+offset_top = 2.0
+offset_bottom = 2.0
+dialogue = ExtResource("2_q46x8")

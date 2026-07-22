@@ -5,7 +5,6 @@
 
 [sub_resource type="Resource" id="Resource_ir31p"]
 script = ExtResource("1_rrgo8")
-speaker_name = "Mio"
 text = "Cuci lukanya dengan [b]air mengalir dan sabun selama 15 menit[/b] ya."
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 

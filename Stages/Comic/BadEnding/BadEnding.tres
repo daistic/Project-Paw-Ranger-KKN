@@ -5,11 +5,15 @@
 
 [sub_resource type="Resource" id="Resource_5i30g"]
 script = ExtResource("1_1oy8n")
-speaker_name = "Gilang"
 text = "Hmm... badanku kok demam ya? Kepalaku juga pusing..."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_27ljm"]
+script = ExtResource("1_1oy8n")
+line_event = 11
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [resource]
 script = ExtResource("2_epist")
-lines = Array[ExtResource("1_1oy8n")]([SubResource("Resource_5i30g")])
+lines = Array[ExtResource("1_1oy8n")]([SubResource("Resource_5i30g"), SubResource("Resource_27ljm")])
 metadata/_custom_type_script = "uid://icyiph7n2cnx"
