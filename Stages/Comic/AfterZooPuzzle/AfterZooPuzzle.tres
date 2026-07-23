@@ -10,8 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://uc810567pmex" path="res://Assets/Drawn/Adegan 2/ZOO scene 2.2png (1).png" id="7_0aea3"]
 [ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="8_yfxrb"]
 [ext_resource type="Texture2D" uid="uid://nji48vy6rirm" path="res://Assets/Drawn/Adegan Akhiran/ZOO scene 8.png" id="9_xv6ye"]
-[ext_resource type="Texture2D" uid="uid://u1e0wbbpo34h" path="res://Assets/Drawn/TextArea/Box 1.png" id="10_0tsj1"]
-[ext_resource type="Texture2D" uid="uid://bp07rrgbs3g2v" path="res://Assets/Drawn/TextArea/TV.png" id="11_kbd3v"]
+[ext_resource type="Texture2D" uid="uid://blpok64i7eo" path="res://Assets/Missing_Icon.png" id="10_j7iv0"]
 
 [sub_resource type="Resource" id="Resource_rrgo8"]
 script = ExtResource("1_27ljm")
@@ -135,8 +134,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_voi2y"]
 script = ExtResource("1_27ljm")
-speaker_texture = ExtResource("11_kbd3v")
-box_texture = ExtResource("10_0tsj1")
+speaker_texture = ExtResource("10_j7iv0")
 text = "Sejak hari itu, Mio dan Gilang selalu mengingatkan teman-teman mereka agar berani bermain dengan aman dan tahu cara mencegah rabies."
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
