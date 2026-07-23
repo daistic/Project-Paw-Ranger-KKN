@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cqiogfq8sk4q4" path="res://Stages/Comic/Comic.gd" id="1_3dhto"]
 [ext_resource type="Resource" uid="uid://ceciey5lhgr6a" path="res://Stages/Comic/00VIBRANT/Test/dialoguesample.tres" id="2_27l8w"]
 [ext_resource type="Texture2D" uid="uid://bk86bt7xokts0" path="res://Assets/white_texture.png" id="3_vsjab"]
+[ext_resource type="Script" uid="uid://x7wyelwg5aim" path="res://Common/Parallax.gd" id="4_e44ut"]
 [ext_resource type="Texture2D" uid="uid://c4bmvj6yvc0a1" path="res://Assets/Drawn/TextArea/Box 2.png" id="4_fe62q"]
 [ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="5_f6177"]
 [ext_resource type="FontFile" uid="uid://c46pfjqmtnw74" path="res://Assets/Fonts/Manga/mangat.ttf" id="5_fe62q"]
@@ -97,7 +98,7 @@ tracks/1/keys = {
 tracks/2/type = "method"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("TextArea")
+tracks/2/path = NodePath("TextParallax/TextArea")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -180,7 +181,7 @@ tracks/3/keys = {
 tracks/4/type = "method"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("TextArea")
+tracks/4/path = NodePath("TextParallax/TextArea")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -278,7 +279,17 @@ grow_horizontal = 2
 grow_vertical = 2
 expand_mode = 3
 
-[node name="TextArea" type="TextureRect" parent="." unique_id=825573544]
+[node name="TextParallax" type="Control" parent="." unique_id=839474411]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("4_e44ut")
+
+[node name="TextArea" type="TextureRect" parent="TextParallax" unique_id=825573544]
 visible = false
 custom_minimum_size = Vector2(0, 275)
 layout_mode = 1
@@ -286,11 +297,11 @@ anchors_preset = 12
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -150.0
+offset_top = -275.0
 grow_horizontal = 2
 grow_vertical = 0
 
-[node name="LineContainer" type="MarginContainer" parent="TextArea" unique_id=574640758]
+[node name="LineContainer" type="MarginContainer" parent="TextParallax/TextArea" unique_id=574640758]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -300,13 +311,13 @@ grow_vertical = 2
 theme_override_constants/margin_left = 281
 theme_override_constants/margin_top = 69
 
-[node name="LineBox" type="TextureRect" parent="TextArea/LineContainer" unique_id=1920658468]
+[node name="LineBox" type="TextureRect" parent="TextParallax/TextArea/LineContainer" unique_id=1920658468]
 layout_mode = 2
 texture = ExtResource("4_fe62q")
 expand_mode = 5
 stretch_mode = 5
 
-[node name="MarginContainer" type="MarginContainer" parent="TextArea/LineContainer/LineBox" unique_id=1217215168]
+[node name="MarginContainer" type="MarginContainer" parent="TextParallax/TextArea/LineContainer/LineBox" unique_id=1217215168]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -318,7 +329,7 @@ theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 51
 theme_override_constants/margin_bottom = 54
 
-[node name="LineLabel" type="RichTextLabel" parent="TextArea/LineContainer/LineBox/MarginContainer" unique_id=1830715406]
+[node name="LineLabel" type="RichTextLabel" parent="TextParallax/TextArea/LineContainer/LineBox/MarginContainer" unique_id=1830715406]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/default_color = Color(0, 0, 0, 1)
@@ -332,7 +343,7 @@ bbcode_enabled = true
 text = "lorem [b]ipsum[/b] [i]ipsum[i]"
 scroll_following = true
 
-[node name="MarginContainer" type="MarginContainer" parent="TextArea" unique_id=459624457]
+[node name="MarginContainer" type="MarginContainer" parent="TextParallax/TextArea" unique_id=459624457]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -344,7 +355,7 @@ theme_override_constants/margin_top = 30
 theme_override_constants/margin_right = 733
 theme_override_constants/margin_bottom = 18
 
-[node name="Speaker" type="TextureRect" parent="TextArea/MarginContainer" unique_id=1254727845]
+[node name="Speaker" type="TextureRect" parent="TextParallax/TextArea/MarginContainer" unique_id=1254727845]
 layout_mode = 2
 texture = ExtResource("8_e44ut")
 expand_mode = 5

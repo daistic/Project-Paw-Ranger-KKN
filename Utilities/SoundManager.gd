@@ -9,7 +9,8 @@ const BGM_MAP: Dictionary[String, AudioStream] = {
 const SFX_MAP: Dictionary[String, AudioStream] = {
 	"Button Click" : preload("uid://syd44ncvjikw"),
 	"Drag Puzzle" : preload("uid://dsvdu5ekol7rb"),
-	"Put Puzzle" : preload("uid://bdqmevxtuhe3p")
+	"Put Puzzle" : preload("uid://bdqmevxtuhe3p"),
+	"breaking news": preload("uid://0wwq2kgsvkbk")
 }
 
 var bgm_player: AudioStreamPlayer

@@ -35,6 +35,8 @@ script = ExtResource("1_4jjyg")
 speaker_texture = ExtResource("4_cpr7o")
 box_texture = ExtResource("3_pf0o4")
 text = "Di dunia dimana hewan dan manusia hidup rukun, di sudut Kota Safari, hiduplah seekor kucing pemberani bernama Mio yang dikenal sebagai [b]Paw Ranger[/b]. "
+sfx = "breaking news"
+line_event = 12
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_fe62q"]

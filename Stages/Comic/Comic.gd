@@ -5,10 +5,10 @@ extends Control
 @onready var illustration: TextureRect = $PanelParent/Illustration
 @onready var illustration_2: TextureRect = $PanelParent/Illustration2
 
-@onready var text_area: TextureRect = $TextArea
-@onready var speaker: TextureRect = $TextArea/MarginContainer/Speaker
-@onready var line_box: TextureRect = $TextArea/LineContainer/LineBox
-@onready var line_label: RichTextLabel = $TextArea/LineContainer/LineBox/MarginContainer/LineLabel
+@onready var text_area: TextureRect = $TextParallax/TextArea
+@onready var speaker: TextureRect = $TextParallax/TextArea/MarginContainer/Speaker
+@onready var line_box: TextureRect = $TextParallax/TextArea/LineContainer/LineBox
+@onready var line_label: RichTextLabel = $TextParallax/TextArea/LineContainer/LineBox/MarginContainer/LineLabel
 
 @onready var typing_timer: Timer = $TypingTimer
 @onready var comic_animation: AnimationPlayer = $ComicAnimation
@@ -74,6 +74,9 @@ func _handle_line_events() -> void:
 		DialogueStruct.EVENTS.ZOO_OPTIONS:
 			text_area.hide()
 			zoo_buttons.show()
+		DialogueStruct.EVENTS.PLAY_SFX:
+			SoundManager.play_sfx(dialogue.lines[line_index].sfx)
+			_handle_text_area()
 
 func _handle_text_area() -> void:
 	if is_typing == false:

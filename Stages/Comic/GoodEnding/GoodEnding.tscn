@@ -2,7 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://dcso33gyulutw" path="res://Stages/Comic/BaseComic.tscn" id="1_ce7tp"]
 [ext_resource type="Resource" uid="uid://cthenvs7cpxl" path="res://Stages/Comic/GoodEnding/GoodEnding.tres" id="2_5i30g"]
+[ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="3_ufofc"]
 
 [node name="BaseComic" unique_id=1421982500 instance=ExtResource("1_ce7tp")]
 dialogue = ExtResource("2_5i30g")
 next_scene_key = "puzzle:zoo puzzle"
+
+[node name="Illustration" parent="PanelParent" parent_id_path=PackedInt32Array(1821839016) index="0" unique_id=577194058]
+texture = ExtResource("3_ufofc")

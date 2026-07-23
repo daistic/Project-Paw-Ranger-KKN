@@ -6,6 +6,7 @@ extends Resource
 @export var box_texture: CompressedTexture2D
 @export_multiline var text: String = ""
 @export var panel: CompressedTexture2D
+@export var sfx: String
 @export var line_event: EVENTS
 
 enum EVENTS{
@@ -21,4 +22,5 @@ enum EVENTS{
 	GOTO_PUZZLE,
 	FINISH_GAME,
 	ZOO_OPTIONS,
+	PLAY_SFX
 }
