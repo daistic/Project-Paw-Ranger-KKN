@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://u1e0wbbpo34h"
-path="res://.godot/imported/ZOO TV BOX DRAFT2.png-0f2fedf8ab9372031a05ab316cd25ef2.ctex"
+uid="uid://wjsigj05v41l"
+path="res://.godot/imported/ZOO scene 2.1.png-b6b6c7cbdec94fd31a5372d8ee221abc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Drawn/TextArea/ZOO TV BOX DRAFT2.png"
-dest_files=["res://.godot/imported/ZOO TV BOX DRAFT2.png-0f2fedf8ab9372031a05ab316cd25ef2.ctex"]
+source_file="res://Assets/Drawn/Adegan 2/ZOO scene 2.1.png"
+dest_files=["res://.godot/imported/ZOO scene 2.1.png-b6b6c7cbdec94fd31a5372d8ee221abc.ctex"]
 
 [params]
 

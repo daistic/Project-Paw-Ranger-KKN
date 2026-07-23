@@ -3,11 +3,26 @@
 [ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_4jjyg"]
 [ext_resource type="Texture2D" uid="uid://jcgkyqlcx7rj" path="res://Assets/Drawn/Intro/ZOO INTRO1.png" id="2_hrysu"]
 [ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_sejeh"]
-[ext_resource type="Texture2D" uid="uid://bp07rrgbs3g2v" path="res://Assets/Drawn/TextArea/ZOO TV IMG DRAFT2.png" id="3_vhn71"]
+[ext_resource type="Texture2D" uid="uid://u1e0wbbpo34h" path="res://Assets/Drawn/TextArea/Box 1.png" id="3_pf0o4"]
 [ext_resource type="Texture2D" uid="uid://bowiye0o671a7" path="res://Assets/Drawn/Intro/ZOO INTRO2.png" id="4_0jfjh"]
+[ext_resource type="Texture2D" uid="uid://bp07rrgbs3g2v" path="res://Assets/Drawn/TextArea/TV.png" id="4_cpr7o"]
 [ext_resource type="Texture2D" uid="uid://t23ska6c35mo" path="res://Assets/Drawn/Intro/ZOO INTRO3.png" id="5_hrlmk"]
 [ext_resource type="Texture2D" uid="uid://bstsjqcy7ype7" path="res://Assets/Drawn/Intro/ZOO INTRO4.png" id="6_pf0o4"]
 [ext_resource type="Texture2D" uid="uid://cmcc52vl3e6ny" path="res://Assets/Drawn/Intro/ZOO INTRO5.png" id="8_078dp"]
+[ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="8_hrysu"]
+[ext_resource type="Texture2D" uid="uid://14nvfs0exce7" path="res://Assets/Drawn/Adegan 1/ZOO scene 1.1.png" id="9_yakn0"]
+[ext_resource type="Texture2D" uid="uid://c4bmvj6yvc0a1" path="res://Assets/Drawn/TextArea/Box 2.png" id="11_078dp"]
+[ext_resource type="Texture2D" uid="uid://cwujn2dewunis" path="res://Assets/Drawn/Adegan 1/ZOO scene 1.2.png" id="11_hrlmk"]
+[ext_resource type="Texture2D" uid="uid://b5d4jsifhcqsm" path="res://Assets/Drawn/TextArea/Mio.png" id="12_cpr7o"]
+[ext_resource type="Texture2D" uid="uid://dvs6sg2qx41yp" path="res://Assets/Drawn/Adegan 1/ZOO scene 1.3png.png" id="14_cvkdv"]
+[ext_resource type="Texture2D" uid="uid://deqy461gaple0" path="res://Assets/Drawn/TextArea/gilang.png" id="15_sf6qs"]
+[ext_resource type="Texture2D" uid="uid://b6d2t0cybbba8" path="res://Assets/Drawn/Adegan 1/ZOO scene 1.4.png" id="16_sf6qs"]
+[ext_resource type="Texture2D" uid="uid://chxg374s7uskm" path="res://Assets/Drawn/Adegan 1/ZOO scene 1.5.png" id="17_rgng8"]
+[ext_resource type="Texture2D" uid="uid://d1sd4o0drf362" path="res://Assets/Drawn/Adegan 1/ZOO scene 1.6.png" id="18_cgq3b"]
+[ext_resource type="Texture2D" uid="uid://wjsigj05v41l" path="res://Assets/Drawn/Adegan 2/ZOO scene 2.1.png" id="19_cgq3b"]
+[ext_resource type="Texture2D" uid="uid://uc810567pmex" path="res://Assets/Drawn/Adegan 2/ZOO scene 2.2png (1).png" id="20_n63jb"]
+[ext_resource type="Texture2D" uid="uid://dchgc4q1di2da" path="res://Assets/Drawn/Adegan 2/ZOO scene 2.3 (1).png" id="21_jvh5f"]
+[ext_resource type="Texture2D" uid="uid://blpok64i7eo" path="res://Assets/Missing_Icon.png" id="22_4mvo2"]
 
 [sub_resource type="Resource" id="Resource_hrysu"]
 script = ExtResource("1_4jjyg")
@@ -17,7 +32,8 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_1oy8n"]
 script = ExtResource("1_4jjyg")
-speaker_texture = ExtResource("3_vhn71")
+speaker_texture = ExtResource("4_cpr7o")
+box_texture = ExtResource("3_pf0o4")
 text = "Di dunia dimana hewan dan manusia hidup rukun, di sudut Kota Safari, hiduplah seekor kucing pemberani bernama Mio yang dikenal sebagai [b]Paw Ranger[/b]. "
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
@@ -25,6 +41,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 script = ExtResource("1_4jjyg")
 text = "Setiap hari, ia selalu membantu orang-orang di sekitarnya tanpa lelah dan penuh semangat. "
 panel = ExtResource("4_0jfjh")
+line_event = 3
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_e44ut"]
@@ -38,6 +55,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 script = ExtResource("1_4jjyg")
 text = "Suatu hari, Kota Safari digemparkan oleh berita wabah penyakit rabies."
 panel = ExtResource("6_pf0o4")
+line_event = 3
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_cvkdv"]
@@ -47,7 +65,153 @@ panel = ExtResource("8_078dp")
 line_event = 3
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
+[sub_resource type="Resource" id="Resource_yakn0"]
+script = ExtResource("1_4jjyg")
+text = " "
+panel = ExtResource("8_hrysu")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_0jfjh"]
+script = ExtResource("1_4jjyg")
+panel = ExtResource("9_yakn0")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_hrlmk"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("4_cpr7o")
+box_texture = ExtResource("3_pf0o4")
+text = " Pagi yang cerah di Kota Safari. Mio, si kucing pemberani, berjalan menuju sekolah bersama sahabatnya, Gilang."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_pf0o4"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("12_cpr7o")
+box_texture = ExtResource("11_078dp")
+text = "Selamat pagi, Gilang!  kok, kamu lemes banget?"
+panel = ExtResource("11_hrlmk")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_n76cm"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("15_sf6qs")
+text = "Pagi, Mio. [i](menghela nafas)[/i] Aku gak mau berangkat sekolah."
+panel = ExtResource("14_cvkdv")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_rgng8"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("12_cpr7o")
+text = "Loh, kok gitu? Apa karena penyakit aneh itu ya?"
+panel = ExtResource("16_sf6qs")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_cgq3b"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("15_sf6qs")
+text = "[i](mengangguk)[/i] Aku takut terjangkit. Katanya gak bisa disembuhin."
+panel = ExtResource("17_rgng8")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_jvh5f"]
+script = ExtResource("1_4jjyg")
+text = "Itu bukan penyakit aneh, Namanya rabies. Memang rabies itu penyakit yang berbahaya. Tapi jangan panik dulu."
+panel = ExtResource("18_cgq3b")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_4mvo2"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("15_sf6qs")
+text = "Emangnya bisa sembuh?"
+panel = ExtResource("14_cvkdv")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_xlxxk"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("12_cpr7o")
+text = "Kalau gejalanya sudah muncul, rabies sangat sulit disembuhkan. Tapi [b]rabies bisa dicegah[/b] kalau setelah digigit atau dicakar hewan yang dicurigai rabies kita segera membersihkan luka dan pergi ke puskesmas atau rumah sakit."
+panel = ExtResource("18_cgq3b")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_n63jb"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("15_sf6qs")
+text = "Oh, jadi yang penting cepat ditangani ya?"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_1geut"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("12_cpr7o")
+text = "Betul! Yuk, berangkat sekolah."
+panel = ExtResource("11_hrlmk")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_gvg5l"]
+script = ExtResource("1_4jjyg")
+panel = ExtResource("8_hrysu")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_6nkiq"]
+script = ExtResource("1_4jjyg")
+panel = ExtResource("19_cgq3b")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_fgg3a"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("4_cpr7o")
+box_texture = ExtResource("3_pf0o4")
+text = "Keduanya berjalan dengan riang. Melewati gang yang agak gelap, sesuatu di ujung menarik perhatian Gilang. Sebelum diperingatkan Mio, Gilang sudah berjalan mendekati sosok itu. "
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_j65hl"]
+script = ExtResource("1_4jjyg")
+text = "Seekor anjing yang berjalan sempoyongan, air liurnya membasahi dagu, dan sedang menggeram ganas. "
+panel = ExtResource("20_n63jb")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_skfoh"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("15_sf6qs")
+box_texture = ExtResource("11_078dp")
+text = "Kasihan ya… aku mau lihat lebih dekat."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_30a27"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("12_cpr7o")
+text = "Eh, jangan! Jangan dekati dulu!"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_w5q7e"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("22_4mvo2")
+text = "Terlambat. Anjing itu tiba-tiba mencakar tangan Gilang lalu berlari pergi."
+panel = ExtResource("21_jvh5f")
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_mdb8m"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("15_sf6qs")
+text = "Aduh! Tanganku berdarah!"
+panel = ExtResource("19_cgq3b")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_lbtvk"]
+script = ExtResource("1_4jjyg")
+speaker_texture = ExtResource("12_cpr7o")
+text = "Tenang, Gilang. Kita harus cepat membersihkan lukanya."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
 [resource]
 script = ExtResource("2_sejeh")
-lines = Array[ExtResource("1_4jjyg")]([SubResource("Resource_hrysu"), SubResource("Resource_1oy8n"), SubResource("Resource_fe62q"), SubResource("Resource_e44ut"), SubResource("Resource_p67gn"), SubResource("Resource_cvkdv")])
+lines = Array[ExtResource("1_4jjyg")]([SubResource("Resource_hrysu"), SubResource("Resource_1oy8n"), SubResource("Resource_fe62q"), SubResource("Resource_e44ut"), SubResource("Resource_p67gn"), SubResource("Resource_cvkdv"), SubResource("Resource_yakn0"), SubResource("Resource_0jfjh"), SubResource("Resource_hrlmk"), SubResource("Resource_pf0o4"), SubResource("Resource_n76cm"), SubResource("Resource_rgng8"), SubResource("Resource_cgq3b"), SubResource("Resource_jvh5f"), SubResource("Resource_4mvo2"), SubResource("Resource_xlxxk"), SubResource("Resource_n63jb"), SubResource("Resource_1geut"), SubResource("Resource_gvg5l"), SubResource("Resource_6nkiq"), SubResource("Resource_fgg3a"), SubResource("Resource_j65hl"), SubResource("Resource_skfoh"), SubResource("Resource_30a27"), SubResource("Resource_w5q7e"), SubResource("Resource_mdb8m"), SubResource("Resource_lbtvk")])
 metadata/_custom_type_script = "uid://icyiph7n2cnx"

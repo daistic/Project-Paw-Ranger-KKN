@@ -15,6 +15,13 @@
 [ext_resource type="Texture2D" uid="uid://dyj1ga8uctmqg" path="res://Assets/Puzzle/Puzzle 4.png" id="13_0fhqr"]
 [ext_resource type="Texture2D" uid="uid://1s4admxbc48b" path="res://Assets/Puzzle/Puzzle 5.png" id="14_x71ir"]
 [ext_resource type="Texture2D" uid="uid://b30wp2wueprnc" path="res://Assets/Puzzle/Puzzle 6.png" id="15_22ixj"]
+[ext_resource type="FontFile" uid="uid://c46pfjqmtnw74" path="res://Assets/Fonts/Manga/mangat.ttf" id="16_htkph"]
+[ext_resource type="Texture2D" uid="uid://u1e0wbbpo34h" path="res://Assets/Drawn/TextArea/Box 1.png" id="16_vphpu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_vphpu"]
+font = ExtResource("16_htkph")
+font_size = 22
+font_color = Color(0, 0, 0, 1)
 
 [node name="ZooPuzzle" unique_id=1173406709 node_paths=PackedStringArray("puzzle_grids") instance=ExtResource("1_j6yt4")]
 puzzle_grids = [NodePath("GridGroup/PuzzleGrid"), NodePath("GridGroup/PuzzleGrid2"), NodePath("GridGroup/PuzzleGrid3"), NodePath("GridGroup/PuzzleGrid4"), NodePath("GridGroup/PuzzleGrid5"), NodePath("GridGroup/PuzzleGrid6")]
@@ -107,3 +114,13 @@ fragment_id = 5
 [node name="layout" parent="BackgroundGroup" index="1"]
 modulate = Color(0.5882353, 0.5882353, 0.5882353, 0.39215687)
 position = Vector2(580.00006, 299)
+
+[node name="FinishButton" parent="CanvasLayer/MarginContainer" index="0"]
+custom_minimum_size = Vector2(217.755, 50)
+texture_normal = ExtResource("16_vphpu")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Label" parent="CanvasLayer/MarginContainer/FinishButton" index="0"]
+text = "Selesai"
+label_settings = SubResource("LabelSettings_vphpu")

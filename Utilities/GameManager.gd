@@ -4,7 +4,7 @@ const INTRO = preload("uid://dy875o173nvew")
 const COMIC_ENTRY = preload("uid://dma2xa2vhpt7m")
 const PUZZLE_ENTRY = preload("uid://daggm4ioimut0")
 const ZOO_OPTIONS = preload("uid://dyt2mfvtwx7mj")
-const MAIN_MENU = preload("uid://bl2upi75da1co")
+const MAIN_MENU = preload("uid://da511imylc0qs")
 
 var comic_key: String = ""
 var puzzle_key: String = ""

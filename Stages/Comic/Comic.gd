@@ -7,6 +7,7 @@ extends Control
 
 @onready var text_area: TextureRect = $TextArea
 @onready var speaker: TextureRect = $TextArea/MarginContainer/Speaker
+@onready var line_box: TextureRect = $TextArea/LineContainer/LineBox
 @onready var line_label: RichTextLabel = $TextArea/LineContainer/LineBox/MarginContainer/LineLabel
 
 @onready var typing_timer: Timer = $TypingTimer
@@ -78,6 +79,9 @@ func _handle_text_area() -> void:
 	if is_typing == false:
 		if dialogue.lines[line_index].speaker_texture:
 			speaker.texture = dialogue.lines[line_index].speaker_texture
+		
+		if dialogue.lines[line_index].box_texture:
+			line_box.texture = dialogue.lines[line_index].box_texture
 		
 		_start_typing(dialogue.lines[line_index].text)
 	else:

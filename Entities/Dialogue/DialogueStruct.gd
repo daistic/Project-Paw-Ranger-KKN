@@ -3,6 +3,7 @@ class_name DialogueStruct
 extends Resource
 
 @export var speaker_texture: CompressedTexture2D
+@export var box_texture: CompressedTexture2D
 @export_multiline var text: String = ""
 @export var panel: CompressedTexture2D
 @export var line_event: EVENTS
