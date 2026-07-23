@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://b4lfbi0ylofwb" path="res://Assets/Drawn/Adegan 3/ZOO scene 3.3.png" id="9_gwks3"]
 [ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="10_f67vb"]
 [ext_resource type="Texture2D" uid="uid://clcen7asfs8nw" path="res://Assets/Drawn/Adegan 4/ZOO scene 4.1.png" id="11_gwks3"]
-[ext_resource type="Texture2D" uid="uid://blpok64i7eo" path="res://Assets/Missing_Icon.png" id="12_m8ghk"]
+[ext_resource type="Texture2D" uid="uid://rl6xyrxavd3w" path="res://Assets/Drawn/TextArea/Dokter.png" id="12_gwks3"]
 [ext_resource type="Texture2D" uid="uid://c1tlux3dnuboa" path="res://Assets/Drawn/Adegan 4/ZOO scene 4.2.png" id="13_rxwus"]
 [ext_resource type="Texture2D" uid="uid://w3iipkyyo40o" path="res://Assets/Drawn/Adegan 4/ZOO scene 4.3.png" id="14_fuqog"]
 [ext_resource type="Texture2D" uid="uid://baclkvyfu3nxh" path="res://Assets/Drawn/Adegan 4/ZOO scene 4.4.png" id="15_gwks3"]
@@ -98,7 +98,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_fuqog"]
 script = ExtResource("1_rrgo8")
-speaker_texture = ExtResource("12_m8ghk")
+speaker_texture = ExtResource("12_gwks3")
 box_texture = ExtResource("5_balra")
 text = "Halo, Gilang. Terima kasih sudah datang cepat. Apa yang terjadi?"
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
@@ -112,7 +112,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_q1uc3"]
 script = ExtResource("1_rrgo8")
-speaker_texture = ExtResource("12_m8ghk")
+speaker_texture = ExtResource("12_gwks3")
 text = "Bagus sekali kamu langsung mencuci luka dengan sabun selama 15 menit. Itu langkah pertama yang sangat penting."
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
@@ -126,7 +126,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_q4xjq"]
 script = ExtResource("1_rrgo8")
-speaker_texture = ExtResource("12_m8ghk")
+speaker_texture = ExtResource("12_gwks3")
 text = "Saya akan memeriksa lukanya terlebih dahulu. Karena cakaran ini menembus kulit dan anjingnya dicurigai rabies, [b]Gilang perlu mendapatkan Vaksin Anti Rabies (VAR)[/b] untuk mencegah rabies."
 panel = ExtResource("15_gwks3")
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
@@ -139,7 +139,7 @@ metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_gwks3"]
 script = ExtResource("1_rrgo8")
-speaker_texture = ExtResource("12_m8ghk")
+speaker_texture = ExtResource("12_gwks3")
 text = "Benar. Rabies bisa dicegah bila ditangani sebelum gejalanya muncul."
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 

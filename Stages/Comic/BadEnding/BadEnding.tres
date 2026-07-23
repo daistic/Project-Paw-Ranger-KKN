@@ -1,19 +1,127 @@
 [gd_resource type="Resource" script_class="DialogueResource" format=3 uid="uid://7gtre4ou34vj"]
 
 [ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_1oy8n"]
+[ext_resource type="Texture2D" uid="uid://jcgkyqlcx7rj" path="res://Assets/Drawn/Intro/ZOO INTRO1.png" id="2_6n73u"]
 [ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_epist"]
+[ext_resource type="Texture2D" uid="uid://u1e0wbbpo34h" path="res://Assets/Drawn/TextArea/Box 1.png" id="3_nl1ko"]
+[ext_resource type="Texture2D" uid="uid://bp07rrgbs3g2v" path="res://Assets/Drawn/TextArea/TV.png" id="4_i4e5f"]
+[ext_resource type="Texture2D" uid="uid://c4bmvj6yvc0a1" path="res://Assets/Drawn/TextArea/Box 2.png" id="5_euvta"]
+[ext_resource type="Texture2D" uid="uid://deqy461gaple0" path="res://Assets/Drawn/TextArea/gilang.png" id="6_hv7jx"]
+[ext_resource type="Texture2D" uid="uid://ht1rhcipnwfr" path="res://Assets/Drawn/Bad end/ZOO bad end 1.1.png" id="6_w2jut"]
+[ext_resource type="Texture2D" uid="uid://cjwroufy1bhu" path="res://Assets/Drawn/TextArea/Ibu.png" id="7_l6kki"]
+[ext_resource type="Texture2D" uid="uid://c6ulnrdcifvea" path="res://Assets/Drawn/Bad end/ZOO bad end 1.2.png" id="8_i4e5f"]
+[ext_resource type="Texture2D" uid="uid://blpok64i7eo" path="res://Assets/Missing_Icon.png" id="9_euvta"]
+[ext_resource type="Texture2D" uid="uid://cwe1dltt21kxv" path="res://Assets/Drawn/TextArea/Ayah.png" id="10_l6kki"]
+[ext_resource type="Texture2D" uid="uid://dy8f0ig7gb31y" path="res://Assets/Drawn/Bad end/ZOO bad end 2.1.png" id="11_kt0qa"]
+[ext_resource type="Texture2D" uid="uid://rl6xyrxavd3w" path="res://Assets/Drawn/TextArea/Dokter.png" id="12_w2jut"]
+[ext_resource type="Texture2D" uid="uid://nqjwle475d1e" path="res://Assets/Drawn/Bad end/ZOO bad end 2.2.png" id="13_kt0qa"]
+
+[sub_resource type="Resource" id="Resource_grwdc"]
+script = ExtResource("1_1oy8n")
+panel = ExtResource("2_6n73u")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_3abkq"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("4_i4e5f")
+box_texture = ExtResource("3_nl1ko")
+text = "Pada cerita ini, Gilang tidak segera mencuci lukanya dan tidak memberi tahu orang tuanya. Ia juga tidak pergi ke puskesmas setelah dicakar."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_0ageh"]
+script = ExtResource("1_1oy8n")
+text = "Beberapa minggu kemudian..."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_5i30g"]
 script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("6_hv7jx")
+box_texture = ExtResource("5_euvta")
 text = "Hmm... badanku kok demam ya? Kepalaku juga pusing..."
+panel = ExtResource("6_w2jut")
+line_event = 3
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_27ljm"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("7_l6kki")
+text = "\"Gilang, sini Ibu buatkan minum dulu ya.\" [i](Ibu memberikan segelas air.)[/i]"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_6n73u"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("6_hv7jx")
+text = "[i](Terlihat panik dan mundur.)[/i]
+\"Tidak... tidak... aku tidak mau minum...\"
+"
+panel = ExtResource("8_i4e5f")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_nl1ko"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("7_l6kki")
+text = "\"Lho, biasanya kamu suka minum. Kenapa sekarang takut?\""
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_i4e5f"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("9_euvta")
+text = "Setiap kali melihat air atau mencoba menelan, Gilang merasa sangat kesulitan dan ketakutan."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_hv7jx"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("10_l6kki")
+text = "\"Gilang, ayo kita ke rumah sakit sekarang!\""
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_l6kki"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("9_euvta")
+text = "Sesampainya di rumah sakit..."
+panel = ExtResource("11_kt0qa")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_kt0qa"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("12_w2jut")
+text = "Gilang mengalami gejala yang mengarah ke rabies. Kondisi Gilang semakin memburuk. Ia menjadi sangat gelisah, sulit menelan, berbicara tidak jelas, dan terkadang tampak bingung serta mudah marah."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_w2jut"]
+script = ExtResource("1_1oy8n")
+text = "Sayangnya, Gilang datang terlambat. Rabies hampir selalu berakibat fatal jika gejalanya sudah menunjukkan gejala. Karena itu, setelah digigit atau dicakar hewan yang dicurigai rabies, luka harus segera dicuci dan korban harus segera mendapatkan penanganan medis.\""
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_7bs0a"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("9_euvta")
+text = "Sementara itu, anjing yang mencakar Gilang diobservasi selama [b]14 hari[/b] oleh petugas kesehatan hewan. Beberapa hari kemudian, anjing tersebut menunjukkan gejala rabies dan akhirnya mati. Hasil pemeriksaan menyatakan bahwa [b]anjing tersebut positif rabies.[/b]"
+panel = ExtResource("13_kt0qa")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_yma4p"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("12_w2jut")
+text = "Itulah sebabnya kita tidak boleh menunggu hasil observasi hewan sebelum berobat. Penanganan harus dilakukan segera setelah gigitan atau cakaran terjadi."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_udysm"]
+script = ExtResource("1_1oy8n")
+speaker_texture = ExtResource("9_euvta")
+text = "Karena tidak mendapatkan penanganan sejak awal, kondisi Gilang terus memburuk dan akhirnya [b]meninggal dunia akibat rabies.[/b]"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_ewf1m"]
 script = ExtResource("1_1oy8n")
 line_event = 11
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [resource]
 script = ExtResource("2_epist")
-lines = Array[ExtResource("1_1oy8n")]([SubResource("Resource_5i30g"), SubResource("Resource_27ljm")])
+lines = Array[ExtResource("1_1oy8n")]([SubResource("Resource_grwdc"), SubResource("Resource_3abkq"), SubResource("Resource_0ageh"), SubResource("Resource_5i30g"), SubResource("Resource_27ljm"), SubResource("Resource_6n73u"), SubResource("Resource_nl1ko"), SubResource("Resource_i4e5f"), SubResource("Resource_hv7jx"), SubResource("Resource_l6kki"), SubResource("Resource_kt0qa"), SubResource("Resource_w2jut"), SubResource("Resource_7bs0a"), SubResource("Resource_yma4p"), SubResource("Resource_udysm"), SubResource("Resource_ewf1m")])
 metadata/_custom_type_script = "uid://icyiph7n2cnx"

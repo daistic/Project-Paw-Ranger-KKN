@@ -1,19 +1,151 @@
 [gd_resource type="Resource" script_class="DialogueResource" format=3 uid="uid://d3upx7fye548k"]
 
 [ext_resource type="Script" uid="uid://bf5o4ybofcud1" path="res://Entities/Dialogue/DialogueStruct.gd" id="1_27ljm"]
+[ext_resource type="Texture2D" uid="uid://dblr8rg75gnly" path="res://Assets/Drawn/Adegan Akhiran/ZOO scene 5.png" id="2_101v8"]
 [ext_resource type="Script" uid="uid://icyiph7n2cnx" path="res://Entities/Dialogue/DialogueResource.gd" id="2_gag8r"]
+[ext_resource type="Texture2D" uid="uid://c4bmvj6yvc0a1" path="res://Assets/Drawn/TextArea/Box 2.png" id="3_ntv6c"]
+[ext_resource type="Texture2D" uid="uid://rl6xyrxavd3w" path="res://Assets/Drawn/TextArea/Dokter.png" id="4_kbd3v"]
+[ext_resource type="Texture2D" uid="uid://deqy461gaple0" path="res://Assets/Drawn/TextArea/gilang.png" id="5_xve7u"]
+[ext_resource type="Texture2D" uid="uid://b5d4jsifhcqsm" path="res://Assets/Drawn/TextArea/Mio.png" id="6_mgrhw"]
+[ext_resource type="Texture2D" uid="uid://uc810567pmex" path="res://Assets/Drawn/Adegan 2/ZOO scene 2.2png (1).png" id="7_0aea3"]
+[ext_resource type="Texture2D" uid="uid://dvi8ogkuwj5u" path="res://Assets/black_texture.png" id="8_yfxrb"]
+[ext_resource type="Texture2D" uid="uid://nji48vy6rirm" path="res://Assets/Drawn/Adegan Akhiran/ZOO scene 8.png" id="9_xv6ye"]
+[ext_resource type="Texture2D" uid="uid://u1e0wbbpo34h" path="res://Assets/Drawn/TextArea/Box 1.png" id="10_0tsj1"]
+[ext_resource type="Texture2D" uid="uid://bp07rrgbs3g2v" path="res://Assets/Drawn/TextArea/TV.png" id="11_kbd3v"]
 
 [sub_resource type="Resource" id="Resource_rrgo8"]
 script = ExtResource("1_27ljm")
-text = "Sudah selesai untuk suntikan hari ini. Nanti Gilang harus kembali sesuai jadwal vaksin berikutnya."
+panel = ExtResource("2_101v8")
+line_event = 2
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [sub_resource type="Resource" id="Resource_q46x8"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("4_kbd3v")
+box_texture = ExtResource("3_ntv6c")
+text = "Sudah selesai untuk suntikan hari ini. Nanti Gilang harus kembali sesuai jadwal vaksin berikutnya."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_ntv6c"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("5_xve7u")
+text = "Dok, bagaimana ciri-ciri hewan yang mungkin terkena rabies?"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_mgrhw"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("4_kbd3v")
+text = "Beberapa tandanya antara lain:
+•	air liur berlebihan,
+•	perilaku berubah menjadi sangat agresif atau justru sangat lemas,
+•	sulit menelan,
+•	berjalan sempoyongan,
+•	dan kadang menggigit tanpa diprovokasi."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_yfxrb"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("6_mgrhw")
+text = "Kalau semua hewan galak berarti rabies?"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_0aea3"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("4_kbd3v")
+text = "Belum tentu. Hewan bisa galak karena takut, sakit, atau sedang menjaga anaknya. Jadi jangan langsung menyimpulkan rabies hanya dari satu tanda saja."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_xv6ye"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("5_xve7u")
+text = "Dok, bagaimana dengan anjing yang tadi mencakarku?"
+panel = ExtResource("7_0aea3")
+line_event = 3
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_j7iv0"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("4_kbd3v")
+text = "Kalau memungkinkan, anjing itu perlu [b]diobservasi selama 14 hari[/b] oleh pemilik atau petugas kesehatan hewan."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_0tsj1"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("6_mgrhw")
+text = "Kalau selama 14 hari anjingnya mati berarti pasti rabies ya, Dok?"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_kbd3v"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("4_kbd3v")
+text = "Tidak langsung dipastikan. Bila selama masa observasi anjing [b]menunjukkan gejala rabies, mati, atau hilang[/b], hewan tersebut [b]dicurigai rabies[/b] dan harus segera dilaporkan kepada petugas kesehatan hewan untuk pemeriksaan lebih lanjut."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_lnga1"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("5_xve7u")
+text = "Berarti aku harus menunggu 14 hari dulu sebelum diobati?"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_1pr2d"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("4_kbd3v")
+text = "[b]Tidak. Pengobatan harus dimulai segera hari ini.[/b] Jangan menunggu hasil observasi hewan, karena penanganan yang cepat sangat penting untuk mencegah rabies."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_ggyqo"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("8_yfxrb")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_cvua1"]
+script = ExtResource("1_27ljm")
+panel = ExtResource("9_xv6ye")
+line_event = 2
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_t21rq"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("5_xve7u")
+text = "Makasih ya, Mio. Kalau tadi aku tidak langsung mencuci luka, aku pasti bingung harus bagaimana."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_g0we7"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("6_mgrhw")
+text = "Yang penting sekarang kamu sudah ditangani dengan benar."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_08y05"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("5_xve7u")
+text = "Jadi aku ingat:
+•	jangan sembarangan mendekati hewan,
+•	cuci luka 15 menit dengan sabun dan air mengalir,
+•	beri tahu orang tua,
+•	dan segera ke puskesmas atau rumah sakit.
+"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_cqj1s"]
+script = ExtResource("1_27ljm")
+text = "Tepat sekali! Kita tidak perlu panik, tapi harus [b]bertindak cepat dan benar.[/b]"
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_voi2y"]
+script = ExtResource("1_27ljm")
+speaker_texture = ExtResource("11_kbd3v")
+box_texture = ExtResource("10_0tsj1")
+text = "Sejak hari itu, Mio dan Gilang selalu mengingatkan teman-teman mereka agar berani bermain dengan aman dan tahu cara mencegah rabies."
+metadata/_custom_type_script = "uid://bf5o4ybofcud1"
+
+[sub_resource type="Resource" id="Resource_vi4cr"]
 script = ExtResource("1_27ljm")
 line_event = 11
 metadata/_custom_type_script = "uid://bf5o4ybofcud1"
 
 [resource]
 script = ExtResource("2_gag8r")
-lines = Array[ExtResource("1_27ljm")]([SubResource("Resource_rrgo8"), SubResource("Resource_q46x8")])
+lines = Array[ExtResource("1_27ljm")]([SubResource("Resource_rrgo8"), SubResource("Resource_q46x8"), SubResource("Resource_ntv6c"), SubResource("Resource_mgrhw"), SubResource("Resource_yfxrb"), SubResource("Resource_0aea3"), SubResource("Resource_xv6ye"), SubResource("Resource_j7iv0"), SubResource("Resource_0tsj1"), SubResource("Resource_kbd3v"), SubResource("Resource_lnga1"), SubResource("Resource_1pr2d"), SubResource("Resource_ggyqo"), SubResource("Resource_cvua1"), SubResource("Resource_t21rq"), SubResource("Resource_g0we7"), SubResource("Resource_08y05"), SubResource("Resource_cqj1s"), SubResource("Resource_voi2y"), SubResource("Resource_vi4cr")])
 metadata/_custom_type_script = "uid://icyiph7n2cnx"
