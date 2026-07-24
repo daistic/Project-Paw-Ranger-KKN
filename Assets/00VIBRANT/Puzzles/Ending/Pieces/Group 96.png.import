@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Group 96.png-d45d95a2e8b08d9c8f72e9a90f679a83
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

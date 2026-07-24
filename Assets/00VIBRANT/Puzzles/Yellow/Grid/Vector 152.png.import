@@ -15,7 +15,7 @@ dest_files=["res://.godot/imported/Vector 152.png-e7a43c1b1bbbe7987f91ba04bf8ee8
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
