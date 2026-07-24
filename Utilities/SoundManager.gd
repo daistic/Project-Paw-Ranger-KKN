@@ -1,8 +1,8 @@
 extends Node
 
 const BGM_MAP: Dictionary[String, AudioStream] = {
-	"Story" : preload("uid://ceij7y1ytlwi2"),
-	"Puzzle" : preload("uid://dhvv0qfvfom0k"),
+	"Story" : preload("uid://cdfxeqguusuos"),
+	"Puzzle" : preload("uid://bpwqikfnru44a"),
 	"Ending" : preload("uid://23d6vpyfqrft")
 }
 
